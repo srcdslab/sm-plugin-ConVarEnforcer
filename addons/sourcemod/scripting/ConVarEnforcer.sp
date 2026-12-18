@@ -3,7 +3,7 @@
 #include <sdktools>
 #include <ConVarEnforcer>
 
-#define VERSION "1.1.5"
+#define VERSION "1.1.6"
 
 #undef REQUIRE_PLUGIN
 #include <adminmenu>
